@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Code2, Globe, Cpu, Coffee, Zap, Database, Layout, Server, Terminal, Briefcase, Users, Clock } from 'lucide-react';
 import Tilt from 'react-parallax-tilt';
 import aboutAvatar from '../images/about_avtaar.png';
-import resumePDF from '../resume/jeetPersonal.pdf';
+import resumePDF from '../resume/jeetPortfolio.pdf';
 
 const TechItem = ({ icon: Icon, label }) => (
     <div className="flex flex-col items-center justify-center p-2 bg-white/5 rounded-lg border border-white/10 hover:border-blue-500/50 transition-colors">
